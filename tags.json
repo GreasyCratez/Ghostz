@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "ghostz",
+  "kind": "effect",
+  "style": "modulation",
+  "family": "Mod",
+  "tags": ["flanger", "self-oscillation", "chorus", "stereo", "tempo-sync", "pedal-style", "circuit-bent"],
+  "clap": ["audio-effect", "flanger", "chorus", "stereo"],
+  "vst3": "Fx|Modulation"
+}

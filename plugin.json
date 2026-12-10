@@ -1,0 +1,28 @@
+{
+  "name": "Ghostz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.2.1",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Ghsz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Ghostz",
+  "knobs": [
+    { "parameter": 2, "label": "Zero" },
+    { "parameter": 4, "label": "Rate" },
+    { "parameter": 1, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 3, "label": "Regen" },
+    { "parameter": 5, "label": "Width" },
+    { "parameter": 6, "label": "Shift" }
+  ],
+  "file32": "VST/ghostz-arm32.so",
+  "file64": "VST/ghostz-arm64.so",
+  "description": "Through-zero flanger in the style of an analog TZ flanger pedal: two delay lines that cross the zero point, MIX, ZERO, REGEN, RATE, WIDTH, SHIFT, the two half-wave shape toggles, negative / positive polarity, tap tempo with divisions, ramping / bounce on any knob, all 16 dip switches and two preset slots. Plus our own stereo spread, damping, MPC tempo sync and a BENT page of circuit bends. Knobs sit on the pedal's 0..127 positions.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
