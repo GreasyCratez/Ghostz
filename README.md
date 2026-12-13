@@ -15,7 +15,7 @@ knob value is the 0 to 127 position of the original pedal's knob.
 
 Not affiliated with or endorsed by the makers of the original hardware.
 
-**Status:** 0.2.1 (2026-12-10). Tested on the MPC Key 61 (MPC OS 3.10.1.12), 2026-12-10. Skin change in this version: the status LEDs glow when on and stay dark when off, so a footswitch's state reads at a glance (`tools/led_glow.py`). Not tried on an MPC Sample or a 64-bit MPC.
+**Status:** 0.2.2 (2026-12-12): preset picks move the knobs (see Changes). Before that, 0.2.1 (2026-12-10). Tested on the MPC Key 61 (MPC OS 3.10.1.12), 2026-12-10. Skin change in this version: the status LEDs glow when on and stay dark when off, so a footswitch's state reads at a glance (`tools/led_glow.py`). Not tried on an MPC Sample or a 64-bit MPC.
 
 ## Requirements
 
@@ -121,6 +121,7 @@ Engineering notes: [docs/DESIGN.md](docs/DESIGN.md).
 
 ## Changes
 
+* **0.2.2** (2026-12-12): Picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 * **0.2.1** (2026-12-10): First public release. The status LEDs glow when on and stay dark when off. Skin only: sound, parameters and Q-Links unchanged.
 * **0.2.0** (2026-12-09): New first screen, split 50 / 50 like MoodRing and DownBad: the pedal fills the left half
   (bigger knobs and toggles, a hand-drawn display wordmark, hex-nut footswitches), HIDDEN OPTIONS the right half
