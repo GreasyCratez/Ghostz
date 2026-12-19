@@ -97,6 +97,29 @@ with LEVEL.
 
 Knobs Zero / Rate / Mix, SHIFT Regen / Width / Shift. Program 0 is an engaged, working flanger with those six.
 
+## 3D face (0.3.0, 2026-12-18)
+
+The same face, made 3D (skin only; `skins/Q-Links.json` is byte-identical to 0.2.2's). The pedal is path traced in
+Blender and lies on the family's butcher-block desk; HIDDEN OPTIONS is a panel lying beside it, wood round both.
+The notes under "Face (0.2.0)" still give the layout and the reasons; where they describe how a part is drawn or the
+crate mark, this replaces them.
+
+| File in `tools/` | What it is |
+|---|---|
+| `face_geom.py` | every position, in face units |
+| `face_paint.py` | the print on the box (labels, shape box, wordmark and its ghost, Greasy.wtf mark via `gc_mark`) |
+| `desk_wood.py` | the desk's wood textures (copy of the handbook's `shared/desk_wood.py`) |
+| `render_pedal.py` | the Blender bake into `chassis/`: plate, toggle positions, `anchors.json`, desk, the panel's knob / toggle / key |
+| `make_skin.py` | composes the pages from `chassis/`; never calls Blender, so `build_all.py` does not need it |
+
+Re-bake after a face change: `python tools/face_paint.py`, `python tools/desk_wood.py --out build/desk`, then
+`blender -b -P tools/render_pedal.py`, and again with `-- --deck` and `-- --desk` (`--cpu` when the GPU is busy;
+`--draft`, `--dry` to try things).
+
+Live parts over the plate: the white pointers only (the violet knobs are in the render), rendered toggle patches, LED
+lenses over the chrome bezels, and clear buttons over the rendered footswitches. DIPS and MIDI keep their drawn look;
+MIDI takes the new knob and the Greasy.wtf mark.
+
 ## Face (0.2.0: the 50 / 50 screen)
 
 Source: the manual's straight-on face drawing (`briefs/Ghostz-ref/photo_front.png`) and the dip-bank page; no product

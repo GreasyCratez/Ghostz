@@ -6,8 +6,8 @@ damping.
 
 ![Ghostz, PEDAL page](docs/skin-preview/Ghostz%20-%20PEDAL%20(clean).png)
 
-The first screen is split in two. The left half is the pedal face: six knobs, three toggles, two footswitches and a
-preset toggle. The right half is HIDDEN OPTIONS: POLARITY (the pedal's most important dip switch), the RAMP time, the
+The first screen is split in two. On the left stands the pedal, rendered in 3D on a butcher-block desk: six knobs,
+three toggles, two footswitches and a preset toggle. The panel lying beside it is HIDDEN OPTIONS: POLARITY (the pedal's most important dip switch), the RAMP time, the
 expression pedal, SAVE L / SAVE R for the two preset slots, and our own LEVEL, DAMP, SPREAD (stereo) and MPC SYNC.
 The PEDAL and HIDDEN tabs show the same screen; the tab chooses which half the Q-Links play.
 The other pages hold the 16 dip switches, MIDI and tempo settings, and a BENT page with seven circuit bends. Every
@@ -15,7 +15,7 @@ knob value is the 0 to 127 position of the original pedal's knob.
 
 Not affiliated with or endorsed by the makers of the original hardware.
 
-**Status:** 0.2.2 (2026-12-12): preset picks move the knobs (see Changes). Before that, 0.2.1 (2026-12-10). Tested on the MPC Key 61 (MPC OS 3.10.1.12), 2026-12-10. Skin change in this version: the status LEDs glow when on and stay dark when off, so a footswitch's state reads at a glance (`tools/led_glow.py`). Not tried on an MPC Sample or a 64-bit MPC.
+**Status:** 0.3.0 (2026-12-18): the first screen in 3D. Skin only: built and tested on the computer; tested on the MPC Key 61 (MPC OS 3.11.0.12), 2026-12-19. Not tried on an MPC Sample or a 64-bit MPC.
 
 ## Requirements
 
@@ -121,6 +121,10 @@ Engineering notes: [docs/DESIGN.md](docs/DESIGN.md).
 
 ## Changes
 
+* **0.3.0** (2026-12-18): Skin only: the pedal is now a 3D render (matte black box, violet serrated knobs, chrome
+  toggles and footswitches, the red dip banks over the back edge) standing on a butcher-block desk, with HIDDEN
+  OPTIONS as a panel lying beside it. The Greasy.wtf mark replaces the crate icon. Larger value text and, on DIPS,
+  MIDI and BENT, buttons at least 48 px. Sound, parameters, programs and Q-Links unchanged.
 * **0.2.2** (2026-12-12): Picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 * **0.2.1** (2026-12-10): First public release. The status LEDs glow when on and stay dark when off. Skin only: sound, parameters and Q-Links unchanged.
 * **0.2.0** (2026-12-09): New first screen, split 50 / 50 like MoodRing and DownBad: the pedal fills the left half
